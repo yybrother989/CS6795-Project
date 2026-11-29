@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.egg-info/
+.DS_Store
+.env
+.env.*
+/outputs/baseline/
+/outputs/final-report/
+/report/

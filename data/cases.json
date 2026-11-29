@@ -1,0 +1,272 @@
+[
+  {
+    "case_id": "bank_01",
+    "cue": "bank",
+    "target": {"id": "financial_bank", "text": "A financial institution that stores money and provides loans.", "context": "money loan account interest"},
+    "competitor": {"id": "river_bank", "text": "The land beside a river or stream.", "context": "river water shore fishing"},
+    "neutral_context": "",
+    "compatible_context": "She deposited her salary and applied for a loan.",
+    "competing_context": "They sat beside the river watching the water."
+  },
+  {
+    "case_id": "bat_01",
+    "cue": "bat",
+    "target": {"id": "animal_bat", "text": "A nocturnal flying mammal that navigates using echolocation.", "context": "cave roost wings insects"},
+    "competitor": {"id": "baseball_bat", "text": "A club swung by a hitter to strike a baseball.", "context": "dugout inning pitch swing"},
+    "neutral_context": "",
+    "compatible_context": "At dusk the creatures emerged from the cavern to feed.",
+    "competing_context": "The batter stepped up to the plate and took a swing."
+  },
+  {
+    "case_id": "crane_01",
+    "cue": "crane",
+    "target": {"id": "lifting_crane", "text": "A machine that hoists heavy loads on a long arm.", "context": "construction hook steel cable"},
+    "competitor": {"id": "waterbird_crane", "text": "A tall wading bird with a long neck and legs.", "context": "wetland flock migration reeds"},
+    "neutral_context": "",
+    "compatible_context": "Workers guided a suspended girder across the building site.",
+    "competing_context": "A flock landed in the marsh just before sunset."
+  },
+  {
+    "case_id": "seal_01",
+    "cue": "seal",
+    "target": {"id": "wax_seal", "text": "A wax impression that authenticates or closes a document.", "context": "envelope letter stamp wax"},
+    "competitor": {"id": "marine_seal", "text": "A marine mammal with flippers and a streamlined body.", "context": "ocean fish flippers rocks"},
+    "neutral_context": "",
+    "compatible_context": "She pressed the family crest into the melted wax.",
+    "competing_context": "The animals slid off the rocks and dived for fish."
+  },
+  {
+    "case_id": "spring_01",
+    "cue": "spring",
+    "target": {"id": "coil_spring", "text": "An elastic coil that returns to shape after compression.", "context": "coil tension suspension rebound"},
+    "competitor": {"id": "season_spring", "text": "The season between winter and summer when temperatures rise.", "context": "thaw blossoms planting showers"},
+    "neutral_context": "",
+    "compatible_context": "The suspension compressed when the wheel hit a pothole.",
+    "competing_context": "The snow melted and the first flowers began to bloom."
+  },
+  {
+    "case_id": "bark_01",
+    "cue": "bark",
+    "target": {"id": "tree_bark", "text": "The protective outer layer covering a woody stem.", "context": "trunk branches wood peeling"},
+    "competitor": {"id": "dog_bark", "text": "A short loud sound made by a dog.", "context": "kennel puppy yelp growl"},
+    "neutral_context": "",
+    "compatible_context": "The hiker peeled a loose strip from the trunk.",
+    "competing_context": "The puppy made a sharp sound when the bell rang."
+  },
+  {
+    "case_id": "charge_01",
+    "cue": "charge",
+    "target": {"id": "legal_charge", "text": "A formal accusation that someone committed a criminal offense.", "context": "court indictment prosecutor defendant"},
+    "competitor": {"id": "electric_charge", "text": "A physical property that determines how matter responds to electric fields.", "context": "electron proton polarity attraction"},
+    "neutral_context": "",
+    "compatible_context": "The prosecutor told the judge what the defendant allegedly did.",
+    "competing_context": "The two negatively charged particles moved away from each other."
+  },
+  {
+    "case_id": "chip_01",
+    "cue": "chip",
+    "target": {"id": "computer_chip", "text": "A tiny piece of semiconductor containing an integrated circuit.", "context": "silicon transistors circuit processor"},
+    "competitor": {"id": "potato_chip", "text": "A thin slice of potato fried until crisp.", "context": "crisps snack salty potato"},
+    "neutral_context": "",
+    "compatible_context": "The technician soldered the new processor onto the motherboard.",
+    "competing_context": "She opened a bag and ate a handful of salty crisps."
+  },
+  {
+    "case_id": "club_01",
+    "cue": "club",
+    "target": {"id": "golf_club", "text": "A long-handled implement used to strike a golf ball.", "context": "fairway driver putting caddie"},
+    "competitor": {"id": "social_club", "text": "An association whose members meet for a common interest.", "context": "membership dues meetings committee"},
+    "neutral_context": "",
+    "compatible_context": "The caddie handed the player a driver for the first tee.",
+    "competing_context": "Members paid their dues and elected a new committee."
+  },
+  {
+    "case_id": "date_01",
+    "cue": "date",
+    "target": {"id": "fruit_date", "text": "A sweet edible fruit that grows on certain palms.", "context": "palm dried fruit pit"},
+    "competitor": {"id": "calendar_date", "text": "A particular day identified by its month and year.", "context": "calendar schedule month deadline"},
+    "neutral_context": "",
+    "compatible_context": "He removed the pits and blended the dried fruit with oats.",
+    "competing_context": "She circled the deadline in the July page of her calendar."
+  },
+  {
+    "case_id": "draft_01",
+    "cue": "draft",
+    "target": {"id": "manuscript_draft", "text": "A preliminary version of a text intended for revision.", "context": "editing manuscript notes revision"},
+    "competitor": {"id": "air_draft", "text": "A current of air moving through an enclosed space.", "context": "window doorway breeze chill"},
+    "neutral_context": "",
+    "compatible_context": "Her editor marked the unfinished opening and suggested several changes.",
+    "competing_context": "A cold breeze came in under the poorly fitted door."
+  },
+  {
+    "case_id": "fan_01",
+    "cue": "fan",
+    "target": {"id": "sports_fan", "text": "An enthusiastic follower of a person or team.", "context": "supporter crowd cheering team"},
+    "competitor": {"id": "cooling_fan", "text": "A device with rotating blades that circulates air.", "context": "motor blades cooling ventilation"},
+    "neutral_context": "",
+    "compatible_context": "She cheered for her team from the crowded upper stands.",
+    "competing_context": "The motor spun faster to blow cool air across the room."
+  },
+  {
+    "case_id": "file_01",
+    "cue": "file",
+    "target": {"id": "metal_file", "text": "A hand tool with a rough surface for smoothing material.", "context": "workbench abrasive metal edges"},
+    "competitor": {"id": "digital_file", "text": "A named unit of data stored on a computer.", "context": "folder document storage download"},
+    "neutral_context": "",
+    "compatible_context": "He smoothed the jagged edge of a bracket at the workbench.",
+    "competing_context": "She downloaded the spreadsheet and saved it in a folder."
+  },
+  {
+    "case_id": "jam_01",
+    "cue": "jam",
+    "target": {"id": "traffic_jam", "text": "A blockage in which vehicles move slowly or stop.", "context": "gridlock highway cars commute"},
+    "competitor": {"id": "fruit_jam", "text": "A sweet spread made by boiling fruit with sugar.", "context": "strawberry preserves toast jar"},
+    "neutral_context": "",
+    "compatible_context": "The highway slowed to a crawl after a collision.",
+    "competing_context": "He spooned strawberry preserves from a jar onto his toast."
+  },
+  {
+    "case_id": "key_01",
+    "cue": "key",
+    "target": {"id": "musical_key", "text": "The system of notes organized around a tonal center.", "context": "tonic scale harmony transposition"},
+    "competitor": {"id": "lock_key", "text": "A shaped object inserted into a lock to open it.", "context": "lock door cylinder teeth"},
+    "neutral_context": "",
+    "compatible_context": "She transposed the song into a lower register for the singer.",
+    "competing_context": "He turned the little brass object and the door opened."
+  },
+  {
+    "case_id": "light_01",
+    "cue": "light",
+    "target": {"id": "visible_light", "text": "Electromagnetic radiation that enables humans to see.", "context": "illumination photons brightness shadow"},
+    "competitor": {"id": "low_weight_light", "text": "Having little weight or requiring little effort to lift.", "context": "weight portable lifting load"},
+    "neutral_context": "",
+    "compatible_context": "Sunshine through the blinds cast stripes across the floor.",
+    "competing_context": "She lifted the suitcase with one hand without any strain."
+  },
+  {
+    "case_id": "mole_01",
+    "cue": "mole",
+    "target": {"id": "spy_mole", "text": "A spy who secretly works inside an organization.", "context": "espionage agent secrets infiltration"},
+    "competitor": {"id": "animal_mole", "text": "A small mammal that digs underground tunnels with broad forefeet.", "context": "soil garden tunnel burrow"},
+    "neutral_context": "",
+    "compatible_context": "Someone in the agency had been sharing classified material for years.",
+    "competing_context": "The gardener found fresh mounds where a creature had tunneled."
+  },
+  {
+    "case_id": "mouse_01",
+    "cue": "mouse",
+    "target": {"id": "computer_mouse", "text": "A handheld device that controls a pointer on a computer screen.", "context": "cursor click scroll desktop"},
+    "competitor": {"id": "animal_mouse", "text": "A small rodent with a pointed snout and a long tail.", "context": "rodent trap crumbs squeak"},
+    "neutral_context": "",
+    "compatible_context": "She clicked the icon and moved the cursor across the desktop.",
+    "competing_context": "Tiny paw prints led from the spilled crumbs to a hole."
+  },
+  {
+    "case_id": "organ_01",
+    "cue": "organ",
+    "target": {"id": "pipe_organ", "text": "A keyboard instrument that produces tones by sending air through pipes.", "context": "church pipes pedals keyboard"},
+    "competitor": {"id": "body_organ", "text": "A body structure made of tissues that perform a specific function.", "context": "anatomy tissue function transplant"},
+    "neutral_context": "",
+    "compatible_context": "The musician worked the pedals as the choir began to sing.",
+    "competing_context": "The transplant team assessed whether the donor liver was viable."
+  },
+  {
+    "case_id": "palm_01",
+    "cue": "palm",
+    "target": {"id": "palm_tree", "text": "A tropical tree with a crown of large fronds.", "context": "coconut fronds tropical beach"},
+    "competitor": {"id": "hand_palm", "text": "The inner surface of the hand between fingers and wrist.", "context": "hand fingers wrist grip"},
+    "neutral_context": "",
+    "compatible_context": "A breeze rustled the fronds above the empty beach.",
+    "competing_context": "She caught the coin and closed her fingers around it."
+  },
+  {
+    "case_id": "pen_01",
+    "cue": "pen",
+    "target": {"id": "animal_pen", "text": "A fenced enclosure used to keep animals together.", "context": "livestock fence barn gate"},
+    "competitor": {"id": "writing_pen", "text": "A handheld instrument that marks a surface with ink.", "context": "ink nib writing signature"},
+    "neutral_context": "",
+    "compatible_context": "The farmer shut the gate after the last sheep entered.",
+    "competing_context": "The signature left a dark blot at the bottom of the form."
+  },
+  {
+    "case_id": "pitcher_01",
+    "cue": "pitcher",
+    "target": {"id": "baseball_pitcher", "text": "A baseball player who throws the ball toward the hitter.", "context": "mound inning strike catcher"},
+    "competitor": {"id": "drink_pitcher", "text": "A large container with a handle and spout for pouring drinks.", "context": "jug lemonade handle pouring"},
+    "neutral_context": "",
+    "compatible_context": "The catcher signaled for a curveball in the final inning.",
+    "competing_context": "She refilled everyone's glass with chilled lemonade from the jug."
+  },
+  {
+    "case_id": "plate_01",
+    "cue": "plate",
+    "target": {"id": "tectonic_plate", "text": "A rigid section of Earth's outer layer that moves over geological time.", "context": "tectonics crust fault subduction"},
+    "competitor": {"id": "dinner_plate", "text": "A flat round dish on which food is served.", "context": "table meal dish serving"},
+    "neutral_context": "",
+    "compatible_context": "The earthquake began where one slab slid beneath the other.",
+    "competing_context": "They set a round dish at each place before dinner."
+  },
+  {
+    "case_id": "port_01",
+    "cue": "port",
+    "target": {"id": "network_port", "text": "A numbered endpoint for sending or receiving network traffic.", "context": "network firewall socket packets"},
+    "competitor": {"id": "harbor_port", "text": "A harbor where ships load and unload cargo.", "context": "dock shipping vessel cargo"},
+    "neutral_context": "",
+    "compatible_context": "The firewall blocked inbound connections on that particular number.",
+    "competing_context": "Cranes unloaded shipping containers from the vessel at dawn."
+  },
+  {
+    "case_id": "pupil_01",
+    "cue": "pupil",
+    "target": {"id": "eye_pupil", "text": "The central opening in the iris through which light enters the eye.", "context": "iris dilation vision light"},
+    "competitor": {"id": "student_pupil", "text": "A student who receives instruction from a teacher.", "context": "school lesson homework classroom"},
+    "neutral_context": "",
+    "compatible_context": "The opening narrowed when the doctor shone a penlight.",
+    "competing_context": "The teacher returned the homework and explained the next assignment."
+  },
+  {
+    "case_id": "racket_01",
+    "cue": "racket",
+    "target": {"id": "sports_racket", "text": "A framed implement with strings used to hit a ball.", "context": "tennis string court serve"},
+    "competitor": {"id": "noise_racket", "text": "A loud, prolonged, and disturbing noise.", "context": "noise hammering din disturbance"},
+    "neutral_context": "",
+    "compatible_context": "She tightened the strings before serving from the baseline.",
+    "competing_context": "The hammering next door kept everyone awake before dawn."
+  },
+  {
+    "case_id": "sole_01",
+    "cue": "sole",
+    "target": {"id": "fish_sole", "text": "A flat marine fish with both eyes on one side.", "context": "flatfish fillet seabed seafood"},
+    "competitor": {"id": "shoe_sole", "text": "The bottom surface of a shoe that touches the ground.", "context": "shoe tread rubber cobbler"},
+    "neutral_context": "",
+    "compatible_context": "At the seafood stall he chose a fresh flatfish fillet.",
+    "competing_context": "The cobbler replaced the worn rubber tread on her boot."
+  },
+  {
+    "case_id": "tie_01",
+    "cue": "tie",
+    "target": {"id": "score_tie", "text": "An outcome in which opponents finish with equal scores.", "context": "draw points overtime scoreboard"},
+    "competitor": {"id": "necktie", "text": "A narrow strip of fabric knotted around the neck.", "context": "collar knot suit silk"},
+    "neutral_context": "",
+    "compatible_context": "Both teams had two goals when the final whistle blew.",
+    "competing_context": "He adjusted the silk knot just beneath his collar."
+  },
+  {
+    "case_id": "trunk_01",
+    "cue": "trunk",
+    "target": {"id": "tree_trunk", "text": "The main woody stem that supports a tree's branches.", "context": "bark tree timber branches"},
+    "competitor": {"id": "elephant_trunk", "text": "The long flexible nose an elephant uses to grasp objects.", "context": "elephant nose tusks grasp"},
+    "neutral_context": "",
+    "compatible_context": "The carpenter counted rings in a cross section of oak.",
+    "competing_context": "The elephant curled its nose around a leafy branch."
+  },
+  {
+    "case_id": "mint_01",
+    "cue": "mint",
+    "target": {"id": "coin_mint", "text": "A facility where metal is stamped into official coins.", "context": "coins die currency stamping"},
+    "competitor": {"id": "herb_mint", "text": "An aromatic herb with leaves that have a cool flavor.", "context": "leaves herb aroma peppermint"},
+    "neutral_context": "",
+    "compatible_context": "Workers stamped the new currency with a portrait and year.",
+    "competing_context": "She crushed the fragrant leaves and steeped them in hot water."
+  }
+]

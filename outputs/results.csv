@@ -1,0 +1,271 @@
+case_id,cue,model,alpha,condition,retrieval_context,target_id,competitor_id,retrieved_id,target_score,competitor_score,target_rank,correct,margin,delta_margin,rank_changed
+bank_01,bank,M0,1,neutral,,financial_bank,river_bank,financial_bank,0.576089739799,0.251626610756,1,True,0.324463129044,0,False
+bank_01,bank,M0,1,compatible,She deposited her salary and applied for a loan.,financial_bank,river_bank,financial_bank,0.576089739799,0.251626610756,1,True,0.324463129044,0,False
+bank_01,bank,M0,1,competing,They sat beside the river watching the water.,financial_bank,river_bank,financial_bank,0.576089739799,0.251626610756,1,True,0.324463129044,0,False
+bank_01,bank,M1,0.7,neutral,,financial_bank,river_bank,financial_bank,0.576089739799,0.251626610756,1,True,0.324463129044,0,False
+bank_01,bank,M1,0.7,compatible,She deposited her salary and applied for a loan.,financial_bank,river_bank,financial_bank,0.529677331448,0.187509233505,1,True,0.342168097943,0.0177049688995,False
+bank_01,bank,M1,0.7,competing,They sat beside the river watching the water.,financial_bank,river_bank,financial_bank,0.430266363919,0.308420008421,1,True,0.121846355498,-0.202616773546,False
+bank_01,bank,M2,,neutral,,financial_bank,river_bank,financial_bank,0.576089739799,0.251626610756,1,True,0.324463129044,0,False
+bank_01,bank,M2,,compatible,She deposited her salary and applied for a loan.,financial_bank,river_bank,financial_bank,0.510921895504,0.207338303328,1,True,0.303583592176,-0.0208795368671,False
+bank_01,bank,M2,,competing,They sat beside the river watching the water.,financial_bank,river_bank,river_bank,0.403870463371,0.529354572296,2,False,-0.125484108925,-0.449947237968,True
+bat_01,bat,M0,1,neutral,,animal_bat,baseball_bat,baseball_bat,0.303607165813,0.587335824966,2,False,-0.283728659153,0,False
+bat_01,bat,M0,1,compatible,At dusk the creatures emerged from the cavern to feed.,animal_bat,baseball_bat,baseball_bat,0.303607165813,0.587335824966,2,False,-0.283728659153,0,False
+bat_01,bat,M0,1,competing,The batter stepped up to the plate and took a swing.,animal_bat,baseball_bat,baseball_bat,0.303607165813,0.587335824966,2,False,-0.283728659153,0,False
+bat_01,bat,M1,0.7,neutral,,animal_bat,baseball_bat,baseball_bat,0.303607165813,0.587335824966,2,False,-0.283728659153,0,False
+bat_01,bat,M1,0.7,compatible,At dusk the creatures emerged from the cavern to feed.,animal_bat,baseball_bat,baseball_bat,0.340169081092,0.444193992019,2,False,-0.104024910927,0.179703748226,False
+bat_01,bat,M1,0.7,competing,The batter stepped up to the plate and took a swing.,animal_bat,baseball_bat,baseball_bat,0.249102481455,0.597422522306,2,False,-0.348320040852,-0.0645913816988,False
+bat_01,bat,M2,,neutral,,animal_bat,baseball_bat,baseball_bat,0.303607165813,0.587335824966,2,False,-0.283728659153,0,False
+bat_01,bat,M2,,compatible,At dusk the creatures emerged from the cavern to feed.,animal_bat,baseball_bat,animal_bat,0.474615156651,0.333434343338,1,True,0.141180813313,0.424909472466,True
+bat_01,bat,M2,,competing,The batter stepped up to the plate and took a swing.,animal_bat,baseball_bat,baseball_bat,0.25270909071,0.679705739021,2,False,-0.426996648312,-0.143267989159,False
+crane_01,crane,M0,1,neutral,,lifting_crane,waterbird_crane,lifting_crane,0.387153446674,0.285708010197,1,True,0.101445436478,0,False
+crane_01,crane,M0,1,compatible,Workers guided a suspended girder across the building site.,lifting_crane,waterbird_crane,lifting_crane,0.387153446674,0.285708010197,1,True,0.101445436478,0,False
+crane_01,crane,M0,1,competing,A flock landed in the marsh just before sunset.,lifting_crane,waterbird_crane,lifting_crane,0.387153446674,0.285708010197,1,True,0.101445436478,0,False
+crane_01,crane,M1,0.7,neutral,,lifting_crane,waterbird_crane,lifting_crane,0.387153446674,0.285708010197,1,True,0.101445436478,0,False
+crane_01,crane,M1,0.7,compatible,Workers guided a suspended girder across the building site.,lifting_crane,waterbird_crane,lifting_crane,0.377260306478,0.211926949024,1,True,0.165333357453,0.0638879209757,False
+crane_01,crane,M1,0.7,competing,A flock landed in the marsh just before sunset.,lifting_crane,waterbird_crane,waterbird_crane,0.240122871101,0.342716217041,2,False,-0.10259334594,-0.204038782418,True
+crane_01,crane,M2,,neutral,,lifting_crane,waterbird_crane,lifting_crane,0.387153446674,0.285708010197,1,True,0.101445436478,0,False
+crane_01,crane,M2,,compatible,Workers guided a suspended girder across the building site.,lifting_crane,waterbird_crane,lifting_crane,0.407276272774,0.0634490549564,1,True,0.343827217817,0.24238178134,False
+crane_01,crane,M2,,competing,A flock landed in the marsh just before sunset.,lifting_crane,waterbird_crane,waterbird_crane,0.200621917844,0.281848728657,2,False,-0.081226810813,-0.182672247291,True
+seal_01,seal,M0,1,neutral,,wax_seal,marine_seal,wax_seal,0.344543665648,0.200252473354,1,True,0.144291192293,0,False
+seal_01,seal,M0,1,compatible,She pressed the family crest into the melted wax.,wax_seal,marine_seal,wax_seal,0.344543665648,0.200252473354,1,True,0.144291192293,0,False
+seal_01,seal,M0,1,competing,The animals slid off the rocks and dived for fish.,wax_seal,marine_seal,wax_seal,0.344543665648,0.200252473354,1,True,0.144291192293,0,False
+seal_01,seal,M1,0.7,neutral,,wax_seal,marine_seal,wax_seal,0.344543665648,0.200252473354,1,True,0.144291192293,0,False
+seal_01,seal,M1,0.7,compatible,She pressed the family crest into the melted wax.,wax_seal,marine_seal,wax_seal,0.35930365622,0.169916830212,1,True,0.189386826009,0.0450956337154,False
+seal_01,seal,M1,0.7,competing,The animals slid off the rocks and dived for fish.,wax_seal,marine_seal,marine_seal,0.212006478012,0.306406205893,2,False,-0.094399727881,-0.238690920174,True
+seal_01,seal,M2,,neutral,,wax_seal,marine_seal,wax_seal,0.344543665648,0.200252473354,1,True,0.144291192293,0,False
+seal_01,seal,M2,,compatible,She pressed the family crest into the melted wax.,wax_seal,marine_seal,wax_seal,0.492381870747,0.106394939125,1,True,0.385986931622,0.241695739329,False
+seal_01,seal,M2,,competing,The animals slid off the rocks and dived for fish.,wax_seal,marine_seal,marine_seal,0.231464341283,0.449479937553,2,False,-0.218015596271,-0.362306788564,True
+spring_01,spring,M0,1,neutral,,coil_spring,season_spring,season_spring,0.22537124157,0.595605015755,2,False,-0.370233774185,0,False
+spring_01,spring,M0,1,compatible,The suspension compressed when the wheel hit a pothole.,coil_spring,season_spring,season_spring,0.22537124157,0.595605015755,2,False,-0.370233774185,0,False
+spring_01,spring,M0,1,competing,The snow melted and the first flowers began to bloom.,coil_spring,season_spring,season_spring,0.22537124157,0.595605015755,2,False,-0.370233774185,0,False
+spring_01,spring,M1,0.7,neutral,,coil_spring,season_spring,season_spring,0.22537124157,0.595605015755,2,False,-0.370233774185,0,False
+spring_01,spring,M1,0.7,compatible,The suspension compressed when the wheel hit a pothole.,coil_spring,season_spring,season_spring,0.296808034182,0.402865231037,2,False,-0.106057196856,0.26417657733,False
+spring_01,spring,M1,0.7,competing,The snow melted and the first flowers began to bloom.,coil_spring,season_spring,season_spring,0.147385480255,0.572189098597,2,False,-0.424803618342,-0.0545698441565,False
+spring_01,spring,M2,,neutral,,coil_spring,season_spring,season_spring,0.22537124157,0.595605015755,2,False,-0.370233774185,0,False
+spring_01,spring,M2,,compatible,The suspension compressed when the wheel hit a pothole.,coil_spring,season_spring,coil_spring,0.404403150082,0.310760378838,1,True,0.093642771244,0.463876545429,True
+spring_01,spring,M2,,competing,The snow melted and the first flowers began to bloom.,coil_spring,season_spring,season_spring,0.116301357746,0.614687085152,2,False,-0.498385727406,-0.12815195322,False
+bark_01,bark,M0,1,neutral,,tree_bark,dog_bark,dog_bark,0.226511731744,0.429120898247,2,False,-0.202609166503,0,False
+bark_01,bark,M0,1,compatible,The hiker peeled a loose strip from the trunk.,tree_bark,dog_bark,dog_bark,0.226511731744,0.429120898247,2,False,-0.202609166503,0,False
+bark_01,bark,M0,1,competing,The puppy made a sharp sound when the bell rang.,tree_bark,dog_bark,dog_bark,0.226511731744,0.429120898247,2,False,-0.202609166503,0,False
+bark_01,bark,M1,0.7,neutral,,tree_bark,dog_bark,dog_bark,0.226511731744,0.429120898247,2,False,-0.202609166503,0,False
+bark_01,bark,M1,0.7,compatible,The hiker peeled a loose strip from the trunk.,tree_bark,dog_bark,dog_bark,0.279431505501,0.321556916088,2,False,-0.0421254105866,0.160483755916,False
+bark_01,bark,M1,0.7,competing,The puppy made a sharp sound when the bell rang.,tree_bark,dog_bark,dog_bark,0.177160004526,0.45144238472,2,False,-0.274282380193,-0.0716732136905,False
+bark_01,bark,M2,,neutral,,tree_bark,dog_bark,dog_bark,0.226511731744,0.429120898247,2,False,-0.202609166503,0,False
+bark_01,bark,M2,,compatible,The hiker peeled a loose strip from the trunk.,tree_bark,dog_bark,tree_bark,0.345246553421,0.334906220436,1,True,0.0103403329849,0.212949499488,True
+bark_01,bark,M2,,competing,The puppy made a sharp sound when the bell rang.,tree_bark,dog_bark,dog_bark,0.205776423216,0.628430485725,2,False,-0.42265406251,-0.220044896007,False
+charge_01,charge,M0,1,neutral,,legal_charge,electric_charge,legal_charge,0.311567664146,0.232428818941,1,True,0.0791388452053,0,False
+charge_01,charge,M0,1,compatible,The prosecutor told the judge what the defendant allegedly did.,legal_charge,electric_charge,legal_charge,0.311567664146,0.232428818941,1,True,0.0791388452053,0,False
+charge_01,charge,M0,1,competing,The two negatively charged particles moved away from each other.,legal_charge,electric_charge,legal_charge,0.311567664146,0.232428818941,1,True,0.0791388452053,0,False
+charge_01,charge,M1,0.7,neutral,,legal_charge,electric_charge,legal_charge,0.311567664146,0.232428818941,1,True,0.0791388452053,0,False
+charge_01,charge,M1,0.7,compatible,The prosecutor told the judge what the defendant allegedly did.,legal_charge,electric_charge,legal_charge,0.423622220755,0.181769134849,1,True,0.241853085905,0.1627142407,False
+charge_01,charge,M1,0.7,competing,The two negatively charged particles moved away from each other.,legal_charge,electric_charge,electric_charge,0.253736942261,0.269774413109,2,False,-0.0160374708474,-0.0951763160527,True
+charge_01,charge,M2,,neutral,,legal_charge,electric_charge,legal_charge,0.311567664146,0.232428818941,1,True,0.0791388452053,0,False
+charge_01,charge,M2,,compatible,The prosecutor told the judge what the defendant allegedly did.,legal_charge,electric_charge,legal_charge,0.656431734562,0.146391630173,1,True,0.510040104389,0.430901259184,False
+charge_01,charge,M2,,competing,The two negatively charged particles moved away from each other.,legal_charge,electric_charge,electric_charge,0.329724311829,0.440342187881,2,False,-0.110617876053,-0.189756721258,True
+chip_01,chip,M0,1,neutral,,computer_chip,potato_chip,computer_chip,0.377277731895,0.335700809956,1,True,0.0415769219398,0,False
+chip_01,chip,M0,1,compatible,The technician soldered the new processor onto the motherboard.,computer_chip,potato_chip,computer_chip,0.377277731895,0.335700809956,1,True,0.0415769219398,0,False
+chip_01,chip,M0,1,competing,She opened a bag and ate a handful of salty crisps.,computer_chip,potato_chip,computer_chip,0.377277731895,0.335700809956,1,True,0.0415769219398,0,False
+chip_01,chip,M1,0.7,neutral,,computer_chip,potato_chip,computer_chip,0.377277731895,0.335700809956,1,True,0.0415769219398,0,False
+chip_01,chip,M1,0.7,compatible,The technician soldered the new processor onto the motherboard.,computer_chip,potato_chip,computer_chip,0.408519932628,0.258780732751,1,True,0.149739199877,0.108162277937,False
+chip_01,chip,M1,0.7,competing,She opened a bag and ate a handful of salty crisps.,computer_chip,potato_chip,potato_chip,0.280011598393,0.427360296249,2,False,-0.147348697856,-0.188925619796,True
+chip_01,chip,M2,,neutral,,computer_chip,potato_chip,computer_chip,0.377277731895,0.335700809956,1,True,0.0415769219398,0,False
+chip_01,chip,M2,,compatible,The technician soldered the new processor onto the motherboard.,computer_chip,potato_chip,computer_chip,0.399182498455,0.292829334736,1,True,0.106353163719,0.0647762417793,False
+chip_01,chip,M2,,competing,She opened a bag and ate a handful of salty crisps.,computer_chip,potato_chip,potato_chip,0.224098265171,0.482145667076,2,False,-0.258047401905,-0.299624323845,True
+club_01,club,M0,1,neutral,,golf_club,social_club,social_club,0.185011565685,0.417964786291,2,False,-0.232953220606,0,False
+club_01,club,M0,1,compatible,The caddie handed the player a driver for the first tee.,golf_club,social_club,social_club,0.185011565685,0.417964786291,2,False,-0.232953220606,0,False
+club_01,club,M0,1,competing,Members paid their dues and elected a new committee.,golf_club,social_club,social_club,0.185011565685,0.417964786291,2,False,-0.232953220606,0,False
+club_01,club,M1,0.7,neutral,,golf_club,social_club,social_club,0.185011565685,0.417964786291,2,False,-0.232953220606,0,False
+club_01,club,M1,0.7,compatible,The caddie handed the player a driver for the first tee.,golf_club,social_club,golf_club,0.317494612932,0.316048248857,1,True,0.00144636407495,0.234399584681,True
+club_01,club,M1,0.7,competing,Members paid their dues and elected a new committee.,golf_club,social_club,social_club,0.16515634805,0.494735661149,2,False,-0.329579313099,-0.0966260924935,False
+club_01,club,M2,,neutral,,golf_club,social_club,social_club,0.185011565685,0.417964786291,2,False,-0.232953220606,0,False
+club_01,club,M2,,compatible,The caddie handed the player a driver for the first tee.,golf_club,social_club,golf_club,0.401479333639,0.283930778503,1,True,0.117548555136,0.350501775742,True
+club_01,club,M2,,competing,Members paid their dues and elected a new committee.,golf_club,social_club,social_club,0.178993344307,0.482786238194,2,False,-0.303792893887,-0.0708396732807,False
+date_01,date,M0,1,neutral,,fruit_date,calendar_date,calendar_date,0.0937640294433,0.520289182663,2,False,-0.42652515322,0,False
+date_01,date,M0,1,compatible,He removed the pits and blended the dried fruit with oats.,fruit_date,calendar_date,calendar_date,0.0937640294433,0.520289182663,2,False,-0.42652515322,0,False
+date_01,date,M0,1,competing,She circled the deadline in the July page of her calendar.,fruit_date,calendar_date,calendar_date,0.0937640294433,0.520289182663,2,False,-0.42652515322,0,False
+date_01,date,M1,0.7,neutral,,fruit_date,calendar_date,calendar_date,0.0937640294433,0.520289182663,2,False,-0.42652515322,0,False
+date_01,date,M1,0.7,compatible,He removed the pits and blended the dried fruit with oats.,fruit_date,calendar_date,calendar_date,0.238074610382,0.354796025902,2,False,-0.11672141552,0.3098037377,False
+date_01,date,M1,0.7,competing,She circled the deadline in the July page of her calendar.,fruit_date,calendar_date,calendar_date,0.0557383410633,0.548954057693,2,False,-0.49321571663,-0.0666905634105,False
+date_01,date,M2,,neutral,,fruit_date,calendar_date,calendar_date,0.0937640294433,0.520289182663,2,False,-0.42652515322,0,False
+date_01,date,M2,,compatible,He removed the pits and blended the dried fruit with oats.,fruit_date,calendar_date,calendar_date,0.304228514433,0.357021570206,2,False,-0.0527930557728,0.373732097447,False
+date_01,date,M2,,competing,She circled the deadline in the July page of her calendar.,fruit_date,calendar_date,calendar_date,0.0728164315224,0.517271757126,2,False,-0.444455325603,-0.0179301723838,False
+draft_01,draft,M0,1,neutral,,manuscript_draft,air_draft,manuscript_draft,0.31278565526,0.107254430652,1,True,0.205531224608,0,False
+draft_01,draft,M0,1,compatible,Her editor marked the unfinished opening and suggested several changes.,manuscript_draft,air_draft,manuscript_draft,0.31278565526,0.107254430652,1,True,0.205531224608,0,False
+draft_01,draft,M0,1,competing,A cold breeze came in under the poorly fitted door.,manuscript_draft,air_draft,manuscript_draft,0.31278565526,0.107254430652,1,True,0.205531224608,0,False
+draft_01,draft,M1,0.7,neutral,,manuscript_draft,air_draft,manuscript_draft,0.31278565526,0.107254430652,1,True,0.205531224608,0,False
+draft_01,draft,M1,0.7,compatible,Her editor marked the unfinished opening and suggested several changes.,manuscript_draft,air_draft,manuscript_draft,0.338603687286,0.102992364764,1,True,0.235611322522,0.0300800979137,False
+draft_01,draft,M1,0.7,competing,A cold breeze came in under the poorly fitted door.,manuscript_draft,air_draft,air_draft,0.225972549617,0.267107744515,2,False,-0.0411351948977,-0.246666419506,True
+draft_01,draft,M2,,neutral,,manuscript_draft,air_draft,manuscript_draft,0.31278565526,0.107254430652,1,True,0.205531224608,0,False
+draft_01,draft,M2,,compatible,Her editor marked the unfinished opening and suggested several changes.,manuscript_draft,air_draft,manuscript_draft,0.491530269384,0.107490763068,1,True,0.384039506316,0.178508281708,False
+draft_01,draft,M2,,competing,A cold breeze came in under the poorly fitted door.,manuscript_draft,air_draft,air_draft,0.296922385693,0.333756059408,2,False,-0.0368336737156,-0.242364898324,True
+fan_01,fan,M0,1,neutral,,sports_fan,cooling_fan,sports_fan,0.452022105455,0.285695940256,1,True,0.166326165199,0,False
+fan_01,fan,M0,1,compatible,She cheered for her team from the crowded upper stands.,sports_fan,cooling_fan,sports_fan,0.452022105455,0.285695940256,1,True,0.166326165199,0,False
+fan_01,fan,M0,1,competing,The motor spun faster to blow cool air across the room.,sports_fan,cooling_fan,sports_fan,0.452022105455,0.285695940256,1,True,0.166326165199,0,False
+fan_01,fan,M1,0.7,neutral,,sports_fan,cooling_fan,sports_fan,0.452022105455,0.285695940256,1,True,0.166326165199,0,False
+fan_01,fan,M1,0.7,compatible,She cheered for her team from the crowded upper stands.,sports_fan,cooling_fan,sports_fan,0.492241320014,0.208732115105,1,True,0.283509204909,0.11718303971,False
+fan_01,fan,M1,0.7,competing,The motor spun faster to blow cool air across the room.,sports_fan,cooling_fan,cooling_fan,0.347302941233,0.35563749969,2,False,-0.00833455845714,-0.174660723656,True
+fan_01,fan,M2,,neutral,,sports_fan,cooling_fan,sports_fan,0.452022105455,0.285695940256,1,True,0.166326165199,0,False
+fan_01,fan,M2,,compatible,She cheered for her team from the crowded upper stands.,sports_fan,cooling_fan,sports_fan,0.529778122902,0.21224026382,1,True,0.317537859082,0.151211693883,False
+fan_01,fan,M2,,competing,The motor spun faster to blow cool air across the room.,sports_fan,cooling_fan,cooling_fan,0.29856261611,0.565995812416,2,False,-0.267433196306,-0.433759361506,True
+file_01,file,M0,1,neutral,,metal_file,digital_file,digital_file,0.109247095883,0.319514334202,2,False,-0.210267238319,0,False
+file_01,file,M0,1,compatible,He smoothed the jagged edge of a bracket at the workbench.,metal_file,digital_file,digital_file,0.109247095883,0.319514334202,2,False,-0.210267238319,0,False
+file_01,file,M0,1,competing,She downloaded the spreadsheet and saved it in a folder.,metal_file,digital_file,digital_file,0.109247095883,0.319514334202,2,False,-0.210267238319,0,False
+file_01,file,M1,0.7,neutral,,metal_file,digital_file,digital_file,0.109247095883,0.319514334202,2,False,-0.210267238319,0,False
+file_01,file,M1,0.7,compatible,He smoothed the jagged edge of a bracket at the workbench.,metal_file,digital_file,digital_file,0.197129305452,0.210836782679,2,False,-0.0137074772269,0.196559761092,False
+file_01,file,M1,0.7,competing,She downloaded the spreadsheet and saved it in a folder.,metal_file,digital_file,digital_file,0.0486620537937,0.319223976135,2,False,-0.270561922342,-0.0602946840227,False
+file_01,file,M2,,neutral,,metal_file,digital_file,digital_file,0.109247095883,0.319514334202,2,False,-0.210267238319,0,False
+file_01,file,M2,,compatible,He smoothed the jagged edge of a bracket at the workbench.,metal_file,digital_file,metal_file,0.395791441202,0.224582880735,1,True,0.171208560467,0.381475798786,True
+file_01,file,M2,,competing,She downloaded the spreadsheet and saved it in a folder.,metal_file,digital_file,digital_file,0.0715008974075,0.260498553514,2,False,-0.188997656107,0.021269582212,False
+jam_01,jam,M0,1,neutral,,traffic_jam,fruit_jam,fruit_jam,0.142039000988,0.191302120686,2,False,-0.0492631196976,0,False
+jam_01,jam,M0,1,compatible,The highway slowed to a crawl after a collision.,traffic_jam,fruit_jam,fruit_jam,0.142039000988,0.191302120686,2,False,-0.0492631196976,0,False
+jam_01,jam,M0,1,competing,He spooned strawberry preserves from a jar onto his toast.,traffic_jam,fruit_jam,fruit_jam,0.142039000988,0.191302120686,2,False,-0.0492631196976,0,False
+jam_01,jam,M1,0.7,neutral,,traffic_jam,fruit_jam,fruit_jam,0.142039000988,0.191302120686,2,False,-0.0492631196976,0,False
+jam_01,jam,M1,0.7,compatible,The highway slowed to a crawl after a collision.,traffic_jam,fruit_jam,traffic_jam,0.186441978812,0.128733352572,1,True,0.0577086262405,0.106971745938,True
+jam_01,jam,M1,0.7,competing,He spooned strawberry preserves from a jar onto his toast.,traffic_jam,fruit_jam,fruit_jam,0.0872889559716,0.36983653307,2,False,-0.282547577098,-0.2332844574,False
+jam_01,jam,M2,,neutral,,traffic_jam,fruit_jam,fruit_jam,0.142039000988,0.191302120686,2,False,-0.0492631196976,0,False
+jam_01,jam,M2,,compatible,The highway slowed to a crawl after a collision.,traffic_jam,fruit_jam,traffic_jam,0.521533191204,0.081338763237,1,True,0.440194427967,0.489457547665,True
+jam_01,jam,M2,,competing,He spooned strawberry preserves from a jar onto his toast.,traffic_jam,fruit_jam,fruit_jam,0.146534606814,0.356969207525,2,False,-0.210434600711,-0.161171481013,False
+key_01,key,M0,1,neutral,,musical_key,lock_key,lock_key,0.104792550206,0.256381124258,2,False,-0.151588574052,0,False
+key_01,key,M0,1,compatible,She transposed the song into a lower register for the singer.,musical_key,lock_key,lock_key,0.104792550206,0.256381124258,2,False,-0.151588574052,0,False
+key_01,key,M0,1,competing,He turned the little brass object and the door opened.,musical_key,lock_key,lock_key,0.104792550206,0.256381124258,2,False,-0.151588574052,0,False
+key_01,key,M1,0.7,neutral,,musical_key,lock_key,lock_key,0.104792550206,0.256381124258,2,False,-0.151588574052,0,False
+key_01,key,M1,0.7,compatible,She transposed the song into a lower register for the singer.,musical_key,lock_key,lock_key,0.151428999007,0.174913793337,2,False,-0.0234847943299,0.128103779722,False
+key_01,key,M1,0.7,competing,He turned the little brass object and the door opened.,musical_key,lock_key,lock_key,0.074305702839,0.307953879237,2,False,-0.233648176398,-0.0820596023463,False
+key_01,key,M2,,neutral,,musical_key,lock_key,lock_key,0.104792550206,0.256381124258,2,False,-0.151588574052,0,False
+key_01,key,M2,,compatible,She transposed the song into a lower register for the singer.,musical_key,lock_key,lock_key,0.217819154263,0.252238750458,2,False,-0.0344195961952,0.117168977857,False
+key_01,key,M2,,competing,He turned the little brass object and the door opened.,musical_key,lock_key,lock_key,0.196684733033,0.523402571678,2,False,-0.326717838645,-0.175129264593,False
+light_01,light,M0,1,neutral,,visible_light,low_weight_light,visible_light,0.461422085762,0.270202308893,1,True,0.191219776869,0,False
+light_01,light,M0,1,compatible,Sunshine through the blinds cast stripes across the floor.,visible_light,low_weight_light,visible_light,0.461422085762,0.270202308893,1,True,0.191219776869,0,False
+light_01,light,M0,1,competing,She lifted the suitcase with one hand without any strain.,visible_light,low_weight_light,visible_light,0.461422085762,0.270202308893,1,True,0.191219776869,0,False
+light_01,light,M1,0.7,neutral,,visible_light,low_weight_light,visible_light,0.461422085762,0.270202308893,1,True,0.191219776869,0,False
+light_01,light,M1,0.7,compatible,Sunshine through the blinds cast stripes across the floor.,visible_light,low_weight_light,visible_light,0.424193802476,0.165075924993,1,True,0.259117877483,0.0678981006145,False
+light_01,light,M1,0.7,competing,She lifted the suitcase with one hand without any strain.,visible_light,low_weight_light,visible_light,0.317848841846,0.295258101821,1,True,0.022590740025,-0.168629036844,False
+light_01,light,M2,,neutral,,visible_light,low_weight_light,visible_light,0.461422085762,0.270202308893,1,True,0.191219776869,0,False
+light_01,light,M2,,compatible,Sunshine through the blinds cast stripes across the floor.,visible_light,low_weight_light,visible_light,0.364610552788,0.125021487474,1,True,0.239589065313,0.0483692884445,False
+light_01,light,M2,,competing,She lifted the suitcase with one hand without any strain.,visible_light,low_weight_light,low_weight_light,0.245176881552,0.446108102798,2,False,-0.200931221247,-0.392150998116,True
+mole_01,mole,M0,1,neutral,,spy_mole,animal_mole,spy_mole,0.276023864746,0.232458755374,1,True,0.0435651093721,0,False
+mole_01,mole,M0,1,compatible,Someone in the agency had been sharing classified material for years.,spy_mole,animal_mole,spy_mole,0.276023864746,0.232458755374,1,True,0.0435651093721,0,False
+mole_01,mole,M0,1,competing,The gardener found fresh mounds where a creature had tunneled.,spy_mole,animal_mole,spy_mole,0.276023864746,0.232458755374,1,True,0.0435651093721,0,False
+mole_01,mole,M1,0.7,neutral,,spy_mole,animal_mole,spy_mole,0.276023864746,0.232458755374,1,True,0.0435651093721,0,False
+mole_01,mole,M1,0.7,compatible,Someone in the agency had been sharing classified material for years.,spy_mole,animal_mole,spy_mole,0.302295976877,0.17553614676,1,True,0.126759830117,0.0831947207451,False
+mole_01,mole,M1,0.7,competing,The gardener found fresh mounds where a creature had tunneled.,spy_mole,animal_mole,animal_mole,0.227263133228,0.350704105198,2,False,-0.123440971971,-0.167006081343,True
+mole_01,mole,M2,,neutral,,spy_mole,animal_mole,spy_mole,0.276023864746,0.232458755374,1,True,0.0435651093721,0,False
+mole_01,mole,M2,,compatible,Someone in the agency had been sharing classified material for years.,spy_mole,animal_mole,spy_mole,0.425838202238,0.159340560436,1,True,0.266497641802,0.22293253243,False
+mole_01,mole,M2,,competing,The gardener found fresh mounds where a creature had tunneled.,spy_mole,animal_mole,animal_mole,0.286779224873,0.50526869297,2,False,-0.218489468098,-0.26205457747,True
+mouse_01,mouse,M0,1,neutral,,computer_mouse,animal_mouse,computer_mouse,0.494686245918,0.415063917637,1,True,0.0796223282814,0,False
+mouse_01,mouse,M0,1,compatible,She clicked the icon and moved the cursor across the desktop.,computer_mouse,animal_mouse,computer_mouse,0.494686245918,0.415063917637,1,True,0.0796223282814,0,False
+mouse_01,mouse,M0,1,competing,Tiny paw prints led from the spilled crumbs to a hole.,computer_mouse,animal_mouse,computer_mouse,0.494686245918,0.415063917637,1,True,0.0796223282814,0,False
+mouse_01,mouse,M1,0.7,neutral,,computer_mouse,animal_mouse,computer_mouse,0.494686245918,0.415063917637,1,True,0.0796223282814,0,False
+mouse_01,mouse,M1,0.7,compatible,She clicked the icon and moved the cursor across the desktop.,computer_mouse,animal_mouse,computer_mouse,0.506700325012,0.310571999103,1,True,0.196128325909,0.116505997628,False
+mouse_01,mouse,M1,0.7,competing,Tiny paw prints led from the spilled crumbs to a hole.,computer_mouse,animal_mouse,animal_mouse,0.361704903468,0.436826378107,2,False,-0.0751214746386,-0.15474380292,True
+mouse_01,mouse,M2,,neutral,,computer_mouse,animal_mouse,computer_mouse,0.494686245918,0.415063917637,1,True,0.0796223282814,0,False
+mouse_01,mouse,M2,,compatible,She clicked the icon and moved the cursor across the desktop.,computer_mouse,animal_mouse,computer_mouse,0.455254495144,0.231284528971,1,True,0.223969966173,0.144347637892,False
+mouse_01,mouse,M2,,competing,Tiny paw prints led from the spilled crumbs to a hole.,computer_mouse,animal_mouse,animal_mouse,0.371627390385,0.479573339224,2,False,-0.107945948839,-0.187568277121,True
+organ_01,organ,M0,1,neutral,,pipe_organ,body_organ,body_organ,0.334499239922,0.492143273354,2,False,-0.157644033432,0,False
+organ_01,organ,M0,1,compatible,The musician worked the pedals as the choir began to sing.,pipe_organ,body_organ,body_organ,0.334499239922,0.492143273354,2,False,-0.157644033432,0,False
+organ_01,organ,M0,1,competing,The transplant team assessed whether the donor liver was viable.,pipe_organ,body_organ,body_organ,0.334499239922,0.492143273354,2,False,-0.157644033432,0,False
+organ_01,organ,M1,0.7,neutral,,pipe_organ,body_organ,body_organ,0.334499239922,0.492143273354,2,False,-0.157644033432,0,False
+organ_01,organ,M1,0.7,compatible,The musician worked the pedals as the choir began to sing.,pipe_organ,body_organ,pipe_organ,0.387439626455,0.369087526947,1,True,0.018352099508,0.17599613294,True
+organ_01,organ,M1,0.7,competing,The transplant team assessed whether the donor liver was viable.,pipe_organ,body_organ,body_organ,0.256857391447,0.457776325941,2,False,-0.200918934494,-0.0432749010623,False
+organ_01,organ,M2,,neutral,,pipe_organ,body_organ,body_organ,0.334499239922,0.492143273354,2,False,-0.157644033432,0,False
+organ_01,organ,M2,,compatible,The musician worked the pedals as the choir began to sing.,pipe_organ,body_organ,pipe_organ,0.507920444012,0.35111528635,1,True,0.156805157661,0.314449191093,True
+organ_01,organ,M2,,competing,The transplant team assessed whether the donor liver was viable.,pipe_organ,body_organ,body_organ,0.15159368515,0.294297099113,2,False,-0.142703413963,0.0149406194687,False
+palm_01,palm,M0,1,neutral,,palm_tree,hand_palm,hand_palm,0.299319535494,0.447027385235,2,False,-0.147707849741,0,False
+palm_01,palm,M0,1,compatible,A breeze rustled the fronds above the empty beach.,palm_tree,hand_palm,hand_palm,0.299319535494,0.447027385235,2,False,-0.147707849741,0,False
+palm_01,palm,M0,1,competing,She caught the coin and closed her fingers around it.,palm_tree,hand_palm,hand_palm,0.299319535494,0.447027385235,2,False,-0.147707849741,0,False
+palm_01,palm,M1,0.7,neutral,,palm_tree,hand_palm,hand_palm,0.299319535494,0.447027385235,2,False,-0.147707849741,0,False
+palm_01,palm,M1,0.7,compatible,A breeze rustled the fronds above the empty beach.,palm_tree,hand_palm,palm_tree,0.367652735114,0.337736782432,1,True,0.0299159526825,0.177623802423,True
+palm_01,palm,M1,0.7,competing,She caught the coin and closed her fingers around it.,palm_tree,hand_palm,hand_palm,0.21755835712,0.389637187123,2,False,-0.172078830004,-0.0243709802628,False
+palm_01,palm,M2,,neutral,,palm_tree,hand_palm,hand_palm,0.299319535494,0.447027385235,2,False,-0.147707849741,0,False
+palm_01,palm,M2,,compatible,A breeze rustled the fronds above the empty beach.,palm_tree,hand_palm,palm_tree,0.380812674761,0.361977458,1,True,0.0188352167606,0.166543066502,True
+palm_01,palm,M2,,competing,She caught the coin and closed her fingers around it.,palm_tree,hand_palm,hand_palm,0.189220771194,0.551271438599,2,False,-0.362050667405,-0.214342817664,False
+pen_01,pen,M0,1,neutral,,animal_pen,writing_pen,writing_pen,0.130834788084,0.44640827179,2,False,-0.315573483706,0,False
+pen_01,pen,M0,1,compatible,The farmer shut the gate after the last sheep entered.,animal_pen,writing_pen,writing_pen,0.130834788084,0.44640827179,2,False,-0.315573483706,0,False
+pen_01,pen,M0,1,competing,The signature left a dark blot at the bottom of the form.,animal_pen,writing_pen,writing_pen,0.130834788084,0.44640827179,2,False,-0.315573483706,0,False
+pen_01,pen,M1,0.7,neutral,,animal_pen,writing_pen,writing_pen,0.130834788084,0.44640827179,2,False,-0.315573483706,0,False
+pen_01,pen,M1,0.7,compatible,The farmer shut the gate after the last sheep entered.,animal_pen,writing_pen,writing_pen,0.260839179158,0.289616319537,2,False,-0.028777140379,0.286796343327,False
+pen_01,pen,M1,0.7,competing,The signature left a dark blot at the bottom of the form.,animal_pen,writing_pen,writing_pen,0.102113422379,0.474161463976,2,False,-0.372048041597,-0.0564745578915,False
+pen_01,pen,M2,,neutral,,animal_pen,writing_pen,writing_pen,0.130834788084,0.44640827179,2,False,-0.315573483706,0,False
+pen_01,pen,M2,,compatible,The farmer shut the gate after the last sheep entered.,animal_pen,writing_pen,animal_pen,0.336121439934,0.268818795681,1,True,0.0673026442528,0.382876127958,True
+pen_01,pen,M2,,competing,The signature left a dark blot at the bottom of the form.,animal_pen,writing_pen,writing_pen,0.0273060388863,0.544614195824,2,False,-0.517308156937,-0.201734673232,False
+pitcher_01,pitcher,M0,1,neutral,,baseball_pitcher,drink_pitcher,baseball_pitcher,0.600696563721,0.348792612553,1,True,0.251903951168,0,False
+pitcher_01,pitcher,M0,1,compatible,The catcher signaled for a curveball in the final inning.,baseball_pitcher,drink_pitcher,baseball_pitcher,0.600696563721,0.348792612553,1,True,0.251903951168,0,False
+pitcher_01,pitcher,M0,1,competing,She refilled everyone's glass with chilled lemonade from the jug.,baseball_pitcher,drink_pitcher,baseball_pitcher,0.600696563721,0.348792612553,1,True,0.251903951168,0,False
+pitcher_01,pitcher,M1,0.7,neutral,,baseball_pitcher,drink_pitcher,baseball_pitcher,0.600696563721,0.348792612553,1,True,0.251903951168,0,False
+pitcher_01,pitcher,M1,0.7,compatible,The catcher signaled for a curveball in the final inning.,baseball_pitcher,drink_pitcher,baseball_pitcher,0.60059145689,0.260181634501,1,True,0.340409822389,0.0885058712214,False
+pitcher_01,pitcher,M1,0.7,competing,She refilled everyone's glass with chilled lemonade from the jug.,baseball_pitcher,drink_pitcher,drink_pitcher,0.408263773471,0.430284255743,2,False,-0.0220204822719,-0.27392443344,True
+pitcher_01,pitcher,M2,,neutral,,baseball_pitcher,drink_pitcher,baseball_pitcher,0.600696563721,0.348792612553,1,True,0.251903951168,0,False
+pitcher_01,pitcher,M2,,compatible,The catcher signaled for a curveball in the final inning.,baseball_pitcher,drink_pitcher,baseball_pitcher,0.666307985783,0.223608285189,1,True,0.442699700594,0.190795749426,False
+pitcher_01,pitcher,M2,,competing,She refilled everyone's glass with chilled lemonade from the jug.,baseball_pitcher,drink_pitcher,drink_pitcher,0.265437722206,0.550533294678,2,False,-0.285095572472,-0.53699952364,True
+plate_01,plate,M0,1,neutral,,tectonic_plate,dinner_plate,dinner_plate,0.254409015179,0.351288855076,2,False,-0.0968798398972,0,False
+plate_01,plate,M0,1,compatible,The earthquake began where one slab slid beneath the other.,tectonic_plate,dinner_plate,dinner_plate,0.254409015179,0.351288855076,2,False,-0.0968798398972,0,False
+plate_01,plate,M0,1,competing,They set a round dish at each place before dinner.,tectonic_plate,dinner_plate,dinner_plate,0.254409015179,0.351288855076,2,False,-0.0968798398972,0,False
+plate_01,plate,M1,0.7,neutral,,tectonic_plate,dinner_plate,dinner_plate,0.254409015179,0.351288855076,2,False,-0.0968798398972,0,False
+plate_01,plate,M1,0.7,compatible,The earthquake began where one slab slid beneath the other.,tectonic_plate,dinner_plate,tectonic_plate,0.310902541876,0.239412075281,1,True,0.0714904665947,0.168370306492,True
+plate_01,plate,M1,0.7,competing,They set a round dish at each place before dinner.,tectonic_plate,dinner_plate,dinner_plate,0.196310114861,0.444329106808,2,False,-0.248018991947,-0.15113915205,False
+plate_01,plate,M2,,neutral,,tectonic_plate,dinner_plate,dinner_plate,0.254409015179,0.351288855076,2,False,-0.0968798398972,0,False
+plate_01,plate,M2,,compatible,The earthquake began where one slab slid beneath the other.,tectonic_plate,dinner_plate,tectonic_plate,0.485726743937,0.232417404652,1,True,0.253309339285,0.350189179182,True
+plate_01,plate,M2,,competing,They set a round dish at each place before dinner.,tectonic_plate,dinner_plate,dinner_plate,0.15974843502,0.637781023979,2,False,-0.478032588959,-0.381152749062,False
+port_01,port,M0,1,neutral,,network_port,harbor_port,harbor_port,0.379809826612,0.424651175737,2,False,-0.0448413491249,0,False
+port_01,port,M0,1,compatible,The firewall blocked inbound connections on that particular number.,network_port,harbor_port,harbor_port,0.379809826612,0.424651175737,2,False,-0.0448413491249,0,False
+port_01,port,M0,1,competing,Cranes unloaded shipping containers from the vessel at dawn.,network_port,harbor_port,harbor_port,0.379809826612,0.424651175737,2,False,-0.0448413491249,0,False
+port_01,port,M1,0.7,neutral,,network_port,harbor_port,harbor_port,0.379809826612,0.424651175737,2,False,-0.0448413491249,0,False
+port_01,port,M1,0.7,compatible,The firewall blocked inbound connections on that particular number.,network_port,harbor_port,network_port,0.366095092893,0.311665709317,1,True,0.0544293835759,0.0992707327008,True
+port_01,port,M1,0.7,competing,Cranes unloaded shipping containers from the vessel at dawn.,network_port,harbor_port,harbor_port,0.258237243444,0.476945015788,2,False,-0.218707772344,-0.173866423219,False
+port_01,port,M2,,neutral,,network_port,harbor_port,harbor_port,0.379809826612,0.424651175737,2,False,-0.0448413491249,0,False
+port_01,port,M2,,compatible,The firewall blocked inbound connections on that particular number.,network_port,harbor_port,network_port,0.466160535812,0.292626678944,1,True,0.173533856869,0.218375205994,True
+port_01,port,M2,,competing,Cranes unloaded shipping containers from the vessel at dawn.,network_port,harbor_port,harbor_port,0.235255926847,0.667034029961,2,False,-0.431778103113,-0.386936753988,False
+pupil_01,pupil,M0,1,neutral,,eye_pupil,student_pupil,eye_pupil,0.476187437773,0.309969365597,1,True,0.166218072176,0,False
+pupil_01,pupil,M0,1,compatible,The opening narrowed when the doctor shone a penlight.,eye_pupil,student_pupil,eye_pupil,0.476187437773,0.309969365597,1,True,0.166218072176,0,False
+pupil_01,pupil,M0,1,competing,The teacher returned the homework and explained the next assignment.,eye_pupil,student_pupil,eye_pupil,0.476187437773,0.309969365597,1,True,0.166218072176,0,False
+pupil_01,pupil,M1,0.7,neutral,,eye_pupil,student_pupil,eye_pupil,0.476187437773,0.309969365597,1,True,0.166218072176,0,False
+pupil_01,pupil,M1,0.7,compatible,The opening narrowed when the doctor shone a penlight.,eye_pupil,student_pupil,eye_pupil,0.424642953277,0.231246250495,1,True,0.193396702781,0.0271786306053,False
+pupil_01,pupil,M1,0.7,competing,The teacher returned the homework and explained the next assignment.,eye_pupil,student_pupil,student_pupil,0.345664295182,0.394143253565,2,False,-0.0484789583832,-0.214697030559,True
+pupil_01,pupil,M2,,neutral,,eye_pupil,student_pupil,eye_pupil,0.476187437773,0.309969365597,1,True,0.166218072176,0,False
+pupil_01,pupil,M2,,compatible,The opening narrowed when the doctor shone a penlight.,eye_pupil,student_pupil,eye_pupil,0.566469013691,0.202461227775,1,True,0.364007785916,0.19778971374,False
+pupil_01,pupil,M2,,competing,The teacher returned the homework and explained the next assignment.,eye_pupil,student_pupil,student_pupil,0.302972644567,0.563554167747,2,False,-0.26058152318,-0.426799595356,True
+racket_01,racket,M0,1,neutral,,sports_racket,noise_racket,sports_racket,0.408813357353,0.133511200547,1,True,0.275302156806,0,False
+racket_01,racket,M0,1,compatible,She tightened the strings before serving from the baseline.,sports_racket,noise_racket,sports_racket,0.408813357353,0.133511200547,1,True,0.275302156806,0,False
+racket_01,racket,M0,1,competing,The hammering next door kept everyone awake before dawn.,sports_racket,noise_racket,sports_racket,0.408813357353,0.133511200547,1,True,0.275302156806,0,False
+racket_01,racket,M1,0.7,neutral,,sports_racket,noise_racket,sports_racket,0.408813357353,0.133511200547,1,True,0.275302156806,0,False
+racket_01,racket,M1,0.7,compatible,She tightened the strings before serving from the baseline.,sports_racket,noise_racket,sports_racket,0.431080627441,0.0962664797902,1,True,0.334814147651,0.0595119908452,False
+racket_01,racket,M1,0.7,competing,The hammering next door kept everyone awake before dawn.,sports_racket,noise_racket,sports_racket,0.280526149459,0.177274154127,1,True,0.103251995333,-0.172050161473,False
+racket_01,racket,M2,,neutral,,sports_racket,noise_racket,sports_racket,0.408813357353,0.133511200547,1,True,0.275302156806,0,False
+racket_01,racket,M2,,compatible,She tightened the strings before serving from the baseline.,sports_racket,noise_racket,sports_racket,0.412290543318,0.162160843611,1,True,0.250129699707,-0.025172457099,False
+racket_01,racket,M2,,competing,The hammering next door kept everyone awake before dawn.,sports_racket,noise_racket,noise_racket,0.267244070768,0.297081768513,2,False,-0.0298376977444,-0.30513985455,True
+sole_01,sole,M0,1,neutral,,fish_sole,shoe_sole,shoe_sole,0.15141966939,0.52433270216,2,False,-0.37291303277,0,False
+sole_01,sole,M0,1,compatible,At the seafood stall he chose a fresh flatfish fillet.,fish_sole,shoe_sole,shoe_sole,0.15141966939,0.52433270216,2,False,-0.37291303277,0,False
+sole_01,sole,M0,1,competing,The cobbler replaced the worn rubber tread on her boot.,fish_sole,shoe_sole,shoe_sole,0.15141966939,0.52433270216,2,False,-0.37291303277,0,False
+sole_01,sole,M1,0.7,neutral,,fish_sole,shoe_sole,shoe_sole,0.15141966939,0.52433270216,2,False,-0.37291303277,0,False
+sole_01,sole,M1,0.7,compatible,At the seafood stall he chose a fresh flatfish fillet.,fish_sole,shoe_sole,shoe_sole,0.327520236373,0.39361750558,2,False,-0.0660972692072,0.306815763563,False
+sole_01,sole,M1,0.7,competing,The cobbler replaced the worn rubber tread on her boot.,fish_sole,shoe_sole,shoe_sole,0.123822558299,0.575145506859,2,False,-0.45132294856,-0.07840991579,False
+sole_01,sole,M2,,neutral,,fish_sole,shoe_sole,shoe_sole,0.15141966939,0.52433270216,2,False,-0.37291303277,0,False
+sole_01,sole,M2,,compatible,At the seafood stall he chose a fresh flatfish fillet.,fish_sole,shoe_sole,fish_sole,0.389604657888,0.373337507248,1,True,0.0162671506405,0.389180183411,True
+sole_01,sole,M2,,competing,The cobbler replaced the worn rubber tread on her boot.,fish_sole,shoe_sole,shoe_sole,0.0829647257924,0.57506352663,2,False,-0.492098800838,-0.119185768068,False
+tie_01,tie,M0,1,neutral,,score_tie,necktie,score_tie,0.327713936567,0.302910685539,1,True,0.0248032510281,0,False
+tie_01,tie,M0,1,compatible,Both teams had two goals when the final whistle blew.,score_tie,necktie,score_tie,0.327713936567,0.302910685539,1,True,0.0248032510281,0,False
+tie_01,tie,M0,1,competing,He adjusted the silk knot just beneath his collar.,score_tie,necktie,score_tie,0.327713936567,0.302910685539,1,True,0.0248032510281,0,False
+tie_01,tie,M1,0.7,neutral,,score_tie,necktie,score_tie,0.327713936567,0.302910685539,1,True,0.0248032510281,0,False
+tie_01,tie,M1,0.7,compatible,Both teams had two goals when the final whistle blew.,score_tie,necktie,score_tie,0.310623160005,0.188522841781,1,True,0.122100318223,0.0972970671952,False
+tie_01,tie,M1,0.7,competing,He adjusted the silk knot just beneath his collar.,score_tie,necktie,necktie,0.246088614315,0.425576150417,2,False,-0.179487536103,-0.204290787131,True
+tie_01,tie,M2,,neutral,,score_tie,necktie,score_tie,0.327713936567,0.302910685539,1,True,0.0248032510281,0,False
+tie_01,tie,M2,,compatible,Both teams had two goals when the final whistle blew.,score_tie,necktie,score_tie,0.446904838085,0.254450082779,1,True,0.192454755306,0.167651504278,False
+tie_01,tie,M2,,competing,He adjusted the silk knot just beneath his collar.,score_tie,necktie,necktie,0.139276310802,0.653843283653,2,False,-0.514566972852,-0.53937022388,True
+trunk_01,trunk,M0,1,neutral,,tree_trunk,elephant_trunk,tree_trunk,0.300934523344,0.233619838953,1,True,0.067314684391,0,False
+trunk_01,trunk,M0,1,compatible,The carpenter counted rings in a cross section of oak.,tree_trunk,elephant_trunk,tree_trunk,0.300934523344,0.233619838953,1,True,0.067314684391,0,False
+trunk_01,trunk,M0,1,competing,The elephant curled its nose around a leafy branch.,tree_trunk,elephant_trunk,tree_trunk,0.300934523344,0.233619838953,1,True,0.067314684391,0,False
+trunk_01,trunk,M1,0.7,neutral,,tree_trunk,elephant_trunk,tree_trunk,0.300934523344,0.233619838953,1,True,0.067314684391,0,False
+trunk_01,trunk,M1,0.7,compatible,The carpenter counted rings in a cross section of oak.,tree_trunk,elephant_trunk,tree_trunk,0.312616804242,0.202923123538,1,True,0.109693680704,0.0423789963126,False
+trunk_01,trunk,M1,0.7,competing,The elephant curled its nose around a leafy branch.,tree_trunk,elephant_trunk,elephant_trunk,0.320481917262,0.347590538859,2,False,-0.0271086215973,-0.0944233059883,True
+trunk_01,trunk,M2,,neutral,,tree_trunk,elephant_trunk,tree_trunk,0.300934523344,0.233619838953,1,True,0.067314684391,0,False
+trunk_01,trunk,M2,,compatible,The carpenter counted rings in a cross section of oak.,tree_trunk,elephant_trunk,tree_trunk,0.424282997847,0.272895216942,1,True,0.151387780905,0.0840730965137,False
+trunk_01,trunk,M2,,competing,The elephant curled its nose around a leafy branch.,tree_trunk,elephant_trunk,elephant_trunk,0.447971880436,0.628463745117,2,False,-0.180491864681,-0.247806549072,True
+mint_01,mint,M0,1,neutral,,coin_mint,herb_mint,coin_mint,0.374317348003,0.339609473944,1,True,0.0347078740597,0,False
+mint_01,mint,M0,1,compatible,Workers stamped the new currency with a portrait and year.,coin_mint,herb_mint,coin_mint,0.374317348003,0.339609473944,1,True,0.0347078740597,0,False
+mint_01,mint,M0,1,competing,She crushed the fragrant leaves and steeped them in hot water.,coin_mint,herb_mint,coin_mint,0.374317348003,0.339609473944,1,True,0.0347078740597,0,False
+mint_01,mint,M1,0.7,neutral,,coin_mint,herb_mint,coin_mint,0.374317348003,0.339609473944,1,True,0.0347078740597,0,False
+mint_01,mint,M1,0.7,compatible,Workers stamped the new currency with a portrait and year.,coin_mint,herb_mint,coin_mint,0.424336737394,0.226102963835,1,True,0.198233773559,0.1635258995,False
+mint_01,mint,M1,0.7,competing,She crushed the fragrant leaves and steeped them in hot water.,coin_mint,herb_mint,herb_mint,0.270489296317,0.318978843093,2,False,-0.0484895467758,-0.0831974208355,True
+mint_01,mint,M2,,neutral,,coin_mint,herb_mint,coin_mint,0.374317348003,0.339609473944,1,True,0.0347078740597,0,False
+mint_01,mint,M2,,compatible,Workers stamped the new currency with a portrait and year.,coin_mint,herb_mint,coin_mint,0.579187691212,0.134133785963,1,True,0.445053905249,0.410346031189,False
+mint_01,mint,M2,,competing,She crushed the fragrant leaves and steeped them in hot water.,coin_mint,herb_mint,herb_mint,0.186512634158,0.457351893187,2,False,-0.270839259028,-0.305547133088,True
